@@ -1,4 +1,3 @@
-# Formatting calls
 To be able to use the server the client and the server need to communicate within the same format. The way this is handled is very straight forward. When the client sends it's message the message may only contain the following characters:
 
 ### Allowed characters:
