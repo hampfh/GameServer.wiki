@@ -1,4 +1,4 @@
-For the server to be able to communicate with the clients, rather than only having the clients talk to each other there needs to be some form of API. Here are all calls associated with server communication rather than direct passthrough to other clients.
+The server API user id 0 for communication outwards. This means that if the client receives a command from 0 it is a command issued by the server API. 
 
 ***
 #### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-new-client-connection)
