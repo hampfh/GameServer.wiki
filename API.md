@@ -8,3 +8,9 @@ _Detect when a connected client disconnects_
 
 #### [Server calls](/Hampfh/GameServer/wiki/API-:-Server-Calls)
 _Separating server commands and other clients_
+
+#### [Lobby create]()
+Creating a server lobby
+
+#### [Join lobby]()
+Joining a server lobby
