@@ -1,4 +1,4 @@
-The server API user id 0 for communication outwards. This means that if the client receives a command from 0 it is a command issued by the server API. 
+The server API uses id `0` for outgoing communication as identifyer. This means that if the client receives a command from id `0` it is a command issued by the server.
 
 ***
 #### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-new-client-connection)
