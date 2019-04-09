@@ -1,2 +1,2 @@
 # Learn the server
-* [API](./wiki/API)
+* [API](../API)
