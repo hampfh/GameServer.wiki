@@ -1,4 +1,4 @@
-# Learn the server
+# Documentation
 * [Home](../wiki/home)
 * [Formatting calls](../wiki/formatting-calls)
 * [Server - API](../wiki/API)
