@@ -1,14 +1,17 @@
-The server API uses id `0` for outgoing communication as identifyer. This means that if the client receives a command from id `0` it is a command issued by the server.
+There are two types of calls, calls that the client send to the server so called `Send` operation and the calls that the client receive from the server called `Receive` operations. It will be documented underneath each API call what of these two types the call is. The server API uses id 0 for receive calls. This means that if the client receives a command from id 0 it is an API issued by the server. However, if the client want to perform a send call it must start it's command with the `#` character. This will tell the server to interpret the command not as a package to forward but instead as an API call.
 
-***
-#### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-new-client-connection)
-_Detect when a new connection appears_
-***
-#### [Client disconnect](/Hampfh/GameServer/wiki/API-:-Detecting-client-disconnect)
-_Detect when a connected client disconnects_
-***
-#### [~~Create lobby~~]()
+## API calls:
+#### [~~Create lobby~~]() - [Send]
 _Creating a server lobby_  
 ***
-#### [~~Join lobby~~]()
+#### [Detect start](../wiki/API-:-Initialize-a-game) - [Receive]
+_Instructs the client when to engage in the gameloop_
+***
+#### [Disconnect](../wiki/API-:-Detecting-client-disconnect) - [Receive]
+_Manage a disconnection from other client_
+***
+#### [~~Join lobby~~]() - [Send]
 _Joining a server lobby_  
+***
+#### [New connection](../wiki/API-:-Detecting-new-client-connection) - [Receive]
+_Manage a new connection_
