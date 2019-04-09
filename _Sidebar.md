@@ -1,3 +1,3 @@
 # Learn the server
+* [Formatting calls](../wiki/formatting-calls)
 * [Server - API](../wiki/API)
-* [Formatting class](../wiki/formatting-calls)
