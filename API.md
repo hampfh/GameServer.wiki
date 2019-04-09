@@ -1,10 +1,10 @@
 For the server to be able to communicate with the clients, rather than only having the clients talk to each other there needs to be some form of API. Here are all calls associated with server communication rather than direct passthrough to other clients.
 
-### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-new-client-connection)
-Detect when a new connection appears
+#### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-new-client-connection)
+_Detect when a new connection appears_
 
-### [Client disconnect](/Hampfh/GameServer/wiki/API-:-Detecting-client-disconnect)
-Detect when a connected client disconnects
+#### [Client disconnect](/Hampfh/GameServer/wiki/API-:-Detecting-client-disconnect)
+_Detect when a connected client disconnects_
 
-### [Server calls](/Hampfh/GameServer/wiki/API-:-Server-Calls)
-Separating server commands and other clients
+#### [Server calls](/Hampfh/GameServer/wiki/API-:-Server-Calls)
+_Separating server commands and other clients_
