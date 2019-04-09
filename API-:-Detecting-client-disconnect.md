@@ -1,0 +1,1 @@
+When a clinet has disconnected the server will send a message to all remaining clients telling them that Client#X has disconnected. A disconnect command looks like `{client_id|D}`, D for dead or disconnected.
