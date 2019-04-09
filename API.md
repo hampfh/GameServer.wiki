@@ -7,9 +7,6 @@ _Detect when a new connection appears_
 #### [Client disconnect](/Hampfh/GameServer/wiki/API-:-Detecting-client-disconnect)
 _Detect when a connected client disconnects_
 ***
-#### [Recognizing server](/Hampfh/GameServer/wiki/API-:-Server-Calls)
-_Separating server commands and other clients_
-***
 #### [~~Create lobby~~]()
 _Creating a server lobby_  
 ***
