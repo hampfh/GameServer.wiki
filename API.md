@@ -4,7 +4,7 @@ For the server to be able to communicate with the clients, rather than only havi
 Separating server commands and other clients
 
 ***
-### [Client connecting](/Hampfh/GameServer/wiki/API-:-Detecting-client-disconnect)
+### [Client connecting](/wiki/API-:-Detecting-client-disconnect)
 Detect when a new connection appears
 
 ### Client disconnect
