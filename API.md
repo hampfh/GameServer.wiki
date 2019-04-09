@@ -7,7 +7,7 @@ _Creating a server lobby_
 #### [Detect start](../wiki/API-:-Initialize-a-game) - [Receive]
 _Instructs the client when to engage in the gameloop_
 ***
-#### [Disconnect](../wiki/API-:-Detecting-client-disconnect) - [Receive]
+#### [Disconnect](../wiki/API-:-Detect-client-disconnect) - [Receive]
 _Manage a disconnection from other client_
 ***
 #### [~~Join lobby~~]() - [Send]
