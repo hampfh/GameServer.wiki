@@ -1,5 +1,5 @@
 # Documentation
 * [Home](../wiki/home)
 * [Formatting calls](../wiki/formatting-calls)
-* [Server commands](../wiki/Server-commands)
+* [Server - commands](../wiki/Server-commands)
 * [Server - API](../wiki/API)
