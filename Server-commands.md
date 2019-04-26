@@ -1,14 +1,36 @@
-#### /Start [lobby id]
-Sends a call to all clients connected to the lobby to start. Start command will be formatted as follows {0|S}. The zero means that it is comming from the server, and S means start. If the lobby id parameter in the command is 0 then all lobbies on the server will be targeted.
+# Client commands
+
+### /Client drop [client id]
+**Description:**  
+When called the server will search for the entered client and if found detach it and drop it.  
+**Params:**   
+_client id_: The id of the client to drop.
+
+# Lobby commands
+### /Lobby start [lobby id]
+**Description:**  
+Sends a call to all clients connected to the lobby to start. The connected clients will receive a command formatted as follows `{0|S}`. The zero means that it is coming from the server, and S means "start".  
+**Params:**  
+_lobby id_: The id of the lobby to start. If lobby id is 0 then all lobbies will be targeted. 
 ***
-#### /Lobby create
+### /Lobby create
+**Description:**  
 Creates a separate lobby on the server with a unique id which will be displayed in the server console.
 ***
-#### /Lobby drop [client id]
-The selected client will be dropped from the lobby and deleted.
+### /Lobby drop [lobby id]
+**Description:**  
+The selected lobby will be dropped from the server. All clients attached to this lobby will also be dropped.  
+**Params:**   
+_lobby id_: The id of the lobby to drop.
 ***
-#### /Lobby join [lobby id] [client id]
-This command moves a client from one lobby to another. The server will search for the client and when found it will move this client from the old lobby to the new selected one. Please note that it is the new lobby id which is the lobby parameter in the command. The old lobby will be found by the server if it exists.
-***
-#### /Stop
-Terminates the server by dropping all lobbies and all clients connected to them,
+### /Lobby [lobby id] summon [client id]
+**Description:**  
+This command moves a client from whatever lobby it is in to a new selected one.  
+**Params:**   
+_lobby id_: The id of the lobby to move the client to. **Note:** The lobby where the client is currently attached before call will be found automatically by the server if it exists.
+_client id_: The id of the client to perform move action on.
+
+# Server commands
+### /Stop
+**Description:**  
+Terminates the server by dropping all lobbies and all clients connected to them.
