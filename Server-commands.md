@@ -1,3 +1,5 @@
+The server commands are instructions which can be entered from the server console in order to manage the server. The server command can manage operations for individual clients, lobbies and also the whole server.
+
 # Client commands
 
 ### /Client drop [client id]
