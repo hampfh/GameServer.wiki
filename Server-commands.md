@@ -2,9 +2,9 @@ The server commands are instructions which can be entered from the server consol
 
 # Client commands
 
-### /Client drop [client id]
+### /Client [client id] drop  
 **Description:**  
-When called the server will search for the entered client and if found detach it and drop it.  
+When called the server will search for the entered client and if found detach and drop it.  
 **Params:**   
 _client id_: The id of the client to drop.
 
