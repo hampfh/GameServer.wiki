@@ -7,7 +7,7 @@ _Creating a server lobby_
 #### [Detect start](../wiki/API-:-Initialize-a-game) - [Receive]
 _Receive command from server to engage gameloop_
 ***
-#### [Detect pause](../wiki/API-:-:Pause-a-game) - [Receive]
+#### [Detect pause](../wiki/API-:-Pause-a-game) - [Receive]
 _Receive command from server to pause the currently running gameloop_
 ***
 #### [Disconnect](../wiki/API-:-Detect-client-disconnect) - [Receive]
