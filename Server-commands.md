@@ -13,9 +13,18 @@ _client id_: The id of the client to drop.
 **Description:**  
 Creates a separate lobby on the server with a unique id which will be displayed in the server console.
 ***
+### /Lobby list
+**Description:**  
+This command prints out a table with all running clients in the server console. The command offers information about the lobby id and the number of clients connected to each lobby.
+***
 ### /Lobby [lobby id] start  
 **Description:**  
 Sends a call to all clients connected to the lobby to start. The connected clients will receive a command formatted as follows `{0|S}`. The zero means that it is coming from the server, and S means "start".  
+**Params:**  
+_lobby id_: The id of the lobby to start. If lobby id is 0 then all lobbies will be targeted. 
+### /Lobby [lobby id] pause  
+**Description:**  
+Sends a call to all clients connected to the lobby to pause. The connected clients will receive a command formatted as follows `{0|P}`. The zero means that it is coming from the server, and P means "pause".  
 **Params:**  
 _lobby id_: The id of the lobby to start. If lobby id is 0 then all lobbies will be targeted. 
 ***
