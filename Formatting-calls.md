@@ -6,8 +6,6 @@ To be able to use the server the client and the server needs to communicate with
 * Slash `/`
 * Parentheses `( )`
 * Other allowed characters are: `< > = : ; &`
-### Allowed characters (Regex):
-`[a-zA-Z0-9\/\(\)&:;=<>]`
 
 ***
 
