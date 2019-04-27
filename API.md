@@ -5,7 +5,10 @@ There are two types of calls, calls that the client send to the server so called
 _Creating a server lobby_  
 ***
 #### [Detect start](../wiki/API-:-Initialize-a-game) - [Receive]
-_Instructs the client when to engage in the gameloop_
+_Receive command from server to engage gameloop_
+***
+#### [Detect pause](../wiki/API-:-:Pause-a-game) - [Receive]
+_Receive command from server to pause the currently running gameloop_
 ***
 #### [Disconnect](../wiki/API-:-Detect-client-disconnect) - [Receive]
 _Manage a disconnection from other client_
