@@ -19,6 +19,12 @@ _name tag_: (optional) Possibility to give your lobby a specific name.
 **Description:**  
 This command prints out a table with all running clients in the server console. The command offers information about the lobby id and the number of clients connected to each lobby.
 ***
+### /Lobby [lobby id] list
+**Description:**  
+The lobby list command works a little bit like the overall lobby list command with but is a bit more specific. The lobby list will show the number of connected clients to the targeted lobby and show all the clients with their id.  
+**Params:**  
+_lobby id_: The id of the lobby (or its name tag) to start. 
+***
 ### /Lobby [lobby id] start  
 **Description:**  
 Sends a call to all clients connected to the lobby to start. The connected clients will receive a command formatted as follows `{0|S}`. The zero means that it is coming from the server, and S means "start".  
