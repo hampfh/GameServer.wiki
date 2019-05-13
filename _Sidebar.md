@@ -3,4 +3,4 @@
 * [Formatting calls](../wiki/formatting-calls)
 * [Server - commands](../wiki/Server-commands)
 * [Server - API](../wiki/API)
-* [Rcon](../wiki/rcon)
+* [Rcon](../wiki/Rcon---Remote-Console)
