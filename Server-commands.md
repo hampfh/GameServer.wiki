@@ -9,7 +9,7 @@ When called the server will search for the entered client and if found detach an
 _client id_: The id of the client to drop.
 
 # Lobby commands
-### /Lobby create [lobby id]
+### /Lobby create [name tag]
 **Description:**  
 Creates a separate lobby on the server with a unique id which will be displayed in the server console.
 **Params:**  
