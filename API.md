@@ -16,5 +16,8 @@ _Manage a disconnection from other client_
 #### [Join lobby](../wiki/API-:-Join-a-lobby) - [Send]
 _Join a server lobby_  
 ***
+#### [Leave lobby](../wiki/API-:-Leave-a-lobby) - [Send]
+_Leave a lobby and connect to main_
+***
 #### [New connection](../wiki/API-:-Detecting-new-client-connection) - [Receive]
 _Manage a new connection_
