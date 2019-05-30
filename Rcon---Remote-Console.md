@@ -8,7 +8,7 @@ After the third party client has been granted access to the server communication
 
 ## Rcon example
 The following example is written in python but could be applied in any language wanted.  
-**Note:** For more examples on how to implement rcon for your server take a look at the example folder in the repository.
+**Note:** For more examples on how to implement rcon for your server take a look at the [example folder](https://github.com/Hampfh/GameServer/tree/master/examples) in the repository.
 ```python
 import socket
 
