@@ -1,0 +1,1 @@
+After sending an API request to the server it's quite useful to get something in return telling the client if the request was performed successfully.
