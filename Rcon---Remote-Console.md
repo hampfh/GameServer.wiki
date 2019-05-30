@@ -13,8 +13,6 @@ The following example is written in python but could be applied in any language 
 import socket
 
 # Script built for python 3.7.3
-# Version 0.1
-# Author Hampus Hallkvist
 # Date 08/04/2019
 
 def Connect():
