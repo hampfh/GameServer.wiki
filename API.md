@@ -13,8 +13,8 @@ _Receive command from server to engage gameloop_
 #### [Disconnect](../wiki/API-:-Detect-client-disconnect) - [Receive]
 _Manage a disconnection from other client_
 ***
-#### [~~Join lobby~~]() - [Send]
-_Joining a server lobby_  
+#### [Join lobby](../wiki/API-:-Join-a-lobby) - [Send]
+_Join a server lobby_  
 ***
 #### [New connection](../wiki/API-:-Detecting-new-client-connection) - [Receive]
 _Manage a new connection_
