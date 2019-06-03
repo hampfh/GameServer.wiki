@@ -11,7 +11,7 @@ _client id_: The id of the client to drop.
 # Lobby commands
 ### /Lobby create [name tag]
 **Description:**  
-Creates a separate lobby on the server with a unique id which will be displayed in the server console.
+Creates a separate lobby on the server with a unique id which will be displayed in the server console.  
 **Params:**  
 _name tag_: (optional) Possibility to give your lobby a specific name. 
 ***
@@ -46,7 +46,8 @@ _lobby id_: The id of the lobby (or its name tag) to drop. If lobby id is 0 then
 **Description:**  
 This command moves a client from whatever lobby it is in to a new selected one.  
 **Params:**   
-_lobby id_: The id of the lobby (or its name tag) to move the client to. **Note:** The lobby where the client is currently attached before call will be found automatically by the server if it exists.
+_lobby id_: The id of the lobby (or its name tag) to move the client to.  
+**Note:** The lobby where the client is currently attached before call will be found automatically by the server if it exists.
 _client id_: The id of the client to perform move action on.
 
 # Server commands
